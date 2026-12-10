@@ -428,3 +428,15 @@ FodyWeavers.xsd
 #*.lscache
  
 Logs/
+ 
+*.docx 
+*.xlsx 
+*.pdf
+ 
+*.docx 
+*.xlsx 
+*.pdf
+ 
+*.docx 
+*.xlsx 
+*.pdf

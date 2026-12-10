@@ -25,6 +25,9 @@
             ToolStripMenuItemWorkTimeRecords = new ToolStripMenuItem();
             ToolStripMenuItemSalaryPayments = new ToolStripMenuItem();
             ToolStripMenuItemReports = new ToolStripMenuItem();
+            ToolStripMenuItemDocumentReport = new ToolStripMenuItem();
+            ToolStripMenuItemTableReport = new ToolStripMenuItem();
+            ToolStripMenuItemChartReport = new ToolStripMenuItem();
             menuStripMain.SuspendLayout();
             SuspendLayout();
             menuStripMain.ImageScalingSize = new Size(20, 20);
@@ -61,9 +64,22 @@
             ToolStripMenuItemSalaryPayments.Size = new Size(320, 26);
             ToolStripMenuItemSalaryPayments.Text = "Начисление заработной платы";
             ToolStripMenuItemSalaryPayments.Click += ToolStripMenuItemSalaryPayments_Click;
+            ToolStripMenuItemReports.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItemDocumentReport, ToolStripMenuItemTableReport, ToolStripMenuItemChartReport });
             ToolStripMenuItemReports.Name = "ToolStripMenuItemReports";
             ToolStripMenuItemReports.Size = new Size(120, 24);
             ToolStripMenuItemReports.Text = "Отчеты";
+            ToolStripMenuItemDocumentReport.Name = "ToolStripMenuItemDocumentReport";
+            ToolStripMenuItemDocumentReport.Size = new Size(360, 26);
+            ToolStripMenuItemDocumentReport.Text = "Справочники в Word";
+            ToolStripMenuItemDocumentReport.Click += ToolStripMenuItemDocumentReport_Click;
+            ToolStripMenuItemTableReport.Name = "ToolStripMenuItemTableReport";
+            ToolStripMenuItemTableReport.Size = new Size(360, 26);
+            ToolStripMenuItemTableReport.Text = "Отчет по специалисту в Excel";
+            ToolStripMenuItemTableReport.Click += ToolStripMenuItemTableReport_Click;
+            ToolStripMenuItemChartReport.Name = "ToolStripMenuItemChartReport";
+            ToolStripMenuItemChartReport.Size = new Size(360, 26);
+            ToolStripMenuItemChartReport.Text = "Диаграмма часов по проектам в PDF";
+            ToolStripMenuItemChartReport.Click += ToolStripMenuItemChartReport_Click;
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
@@ -89,5 +105,8 @@
         private ToolStripMenuItem ToolStripMenuItemWorkTimeRecords;
         private ToolStripMenuItem ToolStripMenuItemSalaryPayments;
         private ToolStripMenuItem ToolStripMenuItemReports;
+        private ToolStripMenuItem ToolStripMenuItemDocumentReport;
+        private ToolStripMenuItem ToolStripMenuItemTableReport;
+        private ToolStripMenuItem ToolStripMenuItemChartReport;
     }
 }
