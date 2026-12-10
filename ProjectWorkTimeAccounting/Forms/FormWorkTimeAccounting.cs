@@ -24,6 +24,12 @@ public partial class FormWorkTimeAccounting : Form
 
     private void ToolStripMenuItemSalaryPayments_Click(object? sender, EventArgs e) => ShowForm<FormSalaryPayments>();
 
+    private void ToolStripMenuItemDocumentReport_Click(object? sender, EventArgs e) => ShowForm<FormDocumentReport>();
+
+    private void ToolStripMenuItemTableReport_Click(object? sender, EventArgs e) => ShowForm<FormTableReport>();
+
+    private void ToolStripMenuItemChartReport_Click(object? sender, EventArgs e) => ShowForm<FormChartReport>();
+
     private void ShowForm<T>() where T : Form
     {
         try
